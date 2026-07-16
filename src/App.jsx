@@ -151,7 +151,7 @@ useEffect(() => {
   </div>
   <div className='footer'>
     <div className='footer-card'>
-      <div className='footer-text' onClick={() => test()}>Feito com ❤ por Guilherme Severo.</div>
+      <div className='footer-text'>Feito com ❤ por Guilherme Severo.</div>
       <div className='footer-text important'>Ao clicar no botão de entrar com Google, 
         você aceita a utilização do avatar, nome e email da sua conta Google.
       </div>
