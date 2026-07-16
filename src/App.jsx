@@ -112,7 +112,7 @@ useEffect(() => {
       return;
     }
     const updateOverflow = setInterval(() => {
-      console.log(overflow);
+
       overflow.scrollTo(0, overflow.scrollHeight);
       clearInterval(updateOverflow);
     }, 200);
