@@ -1,0 +1,307 @@
+*{
+  color: var(--font);
+  scrollbar-width: thin;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+:root{
+  --bg: #0F172A;
+  --nav: #111827;
+  --btn: #3B82F6;
+  --btn-red: #f63b3b;
+  --box-shadow: rgba(0,0,0,.15);
+  --font: #fcf8f8;
+  --font-important: orange;
+  --border: white;
+  --border2: gray;
+  --border3: red;
+  --hover: green;
+  --hover2: orange;
+  --user: #22C55E;
+  --message: #374151;
+
+  --font-small: 0.9rem;
+  --font-small-medium: 1.0rem;
+  --font-medium: 1.2rem;
+  --font-large: 2.0rem;
+}
+html{
+  background-color: var(--bg);
+  height: 100%;
+}
+
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  height: clamp(600px, 95dvh, 900px);
+  margin-top: 10px;
+  gap: 10px;
+  
+}
+.nav{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+}
+.nav-text{
+  font-size: var(--font-medium);
+}
+.nav-image{
+  width: 100px;
+  height: 100px;
+  border-radius: 999px;
+  border: 2px solid var(--border);
+}
+.nav-user{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+}
+.login-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+}
+.login-card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-wrap: anywhere;
+  text-align: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 50px;
+  box-shadow: 0 2px 10px var(--box-shadow), 0 2px 20px var(--border);
+}
+.login-button{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  transition: all 0.5s ease;
+}
+.login-button:hover{
+  cursor: pointer;
+  box-shadow: 0 2px 10px var(--box-shadow), 0 2px 10px var(--border);
+}
+.logout-button{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--btn-red);
+  border: none;
+  border-radius: 999px;
+  transition: all 0.5s ease;
+}
+.logout-button:hover{
+  cursor: pointer;
+  box-shadow: 0 0 10px var(--border3);
+}
+.logout-button:focus{
+  cursor: pointer;
+  box-shadow: 0 0 10px var(--border3);
+}
+.chat-container{
+  display: flex;
+  position: relative;
+  width: 90%;
+  height: 100%;
+  flex-direction: column;
+  text-align: center;
+  box-shadow: 0 2px 10px var(--box-shadow), 0 2px 10px var(--border);
+  border-radius: 10px;
+
+}
+.text-window{
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  padding: 5px;
+  height: 80%;
+  border-top: 2px inset var(--border);
+  overflow-y: auto;
+  gap: 20px;
+
+}
+.scroll-button{
+  display: flex;
+  position: sticky;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 30px;
+  visibility: visible;
+  backdrop-filter: blur(1px);
+  border: none;
+  margin: 0;
+  border-radius: 1000px;
+  padding: 5px;
+  background-color: transparent;
+  box-shadow: 0 2px 8px var(--border);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  bottom: 0;
+
+
+}
+.scroll-button:hover{
+  cursor: pointer;
+}
+.message-card{
+  display: flex;
+  flex-direction: row;
+  padding: 5px;
+  gap: 10px;
+
+}
+.message-right{
+  justify-content: flex-end;
+}
+.message-left{
+  justify-content: flex-start;
+}
+.user-card{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  padding: 5px;
+
+}
+.message-image{
+  border-radius: 999px;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--border);
+}
+.message-text-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  border-radius: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  
+  margin-left: 10px;
+  max-width: 80%;
+}
+.message-own{
+  border: 2px solid var(--user);
+  background-color: var(--user);
+}
+.message-other{
+  border: 2px solid var(--message);
+  background-color: var(--message);
+}
+
+.message-name{
+  font-size: var(--font-small);
+  font-style: italic;
+  text-decoration: underline;
+}
+.message-text{
+  font-size: var(--font-small-medium);
+  overflow-wrap: anywhere;
+}
+.input-window{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 24px;
+  border: 2px solid transparent;
+  backdrop-filter: blur(10px);
+  bottom: 0;
+}
+.input{
+  margin: 0; 
+  border: 2px solid var(--border);
+  border-radius: 32px 0 0 32px;
+  outline: none;
+  text-align: left;
+  background-color: transparent;
+  padding: 10px;
+  color: var(--font);
+  width: 90%;
+  height: 100%;
+  transition: all 0.25s ease;
+  
+  
+}
+.input:focus-within{
+  border: 2px solid var(--btn);
+}
+.submit{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--btn);
+  border-radius: 0 32px 32px 0;
+  transition: all 0.25s ease;
+  border: none;
+  height: 100%;
+  outline: none;
+  width: clamp(10%, 15%, 20%);
+}
+.submit:focus{
+  background-color: var(--hover);
+  
+
+}
+.submit:hover{
+  background-color: var(--hover);
+  cursor: pointer;
+  
+
+}
+.footer{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  
+}
+.footer-card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 10px var(--box-shadow), 0 2px 20px var(--border);
+  gap: 10px;
+  border-radius: 10px;
+  padding: 10px;
+  width: 90%;
+}
+.footer-text{
+  text-align: center;
+  font-size: var(--font-medium);
+  overflow-wrap: anywhere;
+}
+.important{
+  color: var(--font-important);
+  font-weight: bolder;
+  font-style: oblique;
+}
